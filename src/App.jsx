@@ -19,7 +19,6 @@ export default function App() {
 
         {/* MAIN APPLICATION */}
         <Route element={<MainLayout />}>
-
           <Route
             path="/dashboard"
             element={<Dashboard />}
@@ -29,19 +28,18 @@ export default function App() {
             path="/calendar"
             element={<CalendarPage />}
           />
-
         </Route>
 
-        {/* DEFAULT ROUTE */}
+        {/* DEFAULT ROUTE - LOGIN FIRST */}
         <Route
           path="/"
-          element={<Navigate to="/dashboard" replace />}
+          element={<Navigate to="/login" replace />}
         />
 
         {/* UNKNOWN ROUTES */}
         <Route
           path="*"
-          element={<Navigate to="/dashboard" replace />}
+          element={<Navigate to="/login" replace />}
         />
 
       </Routes>
